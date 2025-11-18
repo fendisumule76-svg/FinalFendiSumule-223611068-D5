@@ -55,6 +55,7 @@ $routes = [
     ['PUT', '/api/v1/users/{id}', 'Src\\Controllers\\UserController@update'],
     ['DELETE', '/api/v1/users/{id}', 'Src\\Controllers\\UserController@destroy'],
     ['POST', '/api/v1/upload', 'Src\\Controllers\\UploadController@store'],
+    ['GET', '/api/v1/contract', 'Src\\Controllers\\ApiContractController@index']
 ];
 
 // =========================
